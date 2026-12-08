@@ -131,7 +131,7 @@ if (expiryInput) {
 if (checkoutForm) {
     checkoutForm.addEventListener('submit', function (e) {
         e.preventDefault();
-        const storeEmail = 'hello@examplewebsite142.com';
+        const storeEmail = 'orders@examplewebsite142.com';
 
         const firstName = document.getElementById('firstName').value.trim();
         const lastName = document.getElementById('lastName').value.trim();
